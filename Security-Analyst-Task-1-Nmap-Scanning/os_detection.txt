@@ -1,0 +1,10 @@
+# Nmap 7.98 scan initiated Sun Dec  6 05:54:51 2026 as: /usr/lib/nmap/nmap -O -oN Security-Analyst-Task-1-Nmap-Scanning/os_detection.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000096s latency).
+All 1000 scanned ports on localhost (127.0.0.1) are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+Too many fingerprints match this host to give specific OS details
+Network Distance: 0 hops
+
+OS detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Dec  6 05:54:52 2026 -- 1 IP address (1 host up) scanned in 1.79 seconds
